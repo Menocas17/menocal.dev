@@ -7,46 +7,65 @@ export default function Header() {
   const { activeSection, setActiveSection, setTimeOfLastClick } =
     useActiveSection();
 
+  const go = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
+    const elem = document.getElementById(id);
+    if (!elem) return;
+    e.preventDefault();
+    elem.scrollIntoView({ behavior: 'smooth' });
+    setActiveSection(id);
+    setTimeOfLastClick(Date.now());
+    window.history.pushState(null, '', `#${id}`);
+  };
+
   return (
-    <header className='m-auto sticky top-4 z-50 mb-10'>
-      <nav className='flex justify-center items-center min-[380px]:w-max gap-4 sm:gap-8 md:gap-15 m-auto rounded-2xl mt-6 md:mt-8  mb-6 md:mb-10 lg:mb-0 px-5 py-3 backdrop-blur-md bg-white/70 dark:bg-black/40 border border-white/20 shadow-lg'>
-        <ul className='flex flex-wrap min-[380]:flex justify-center items-center gap-4 md:gap-8'>
-          {data.navbar.map((item, index) => {
+    <header className='sticky top-0 z-50 border-b border-[var(--line)] bg-[var(--bg)]/85 backdrop-blur-sm'>
+      <div className='shell flex h-16 items-center justify-between gap-6'>
+        <a
+          href='#hero'
+          onClick={(e) => go(e, 'hero')}
+          className='text-[15px] font-semibold tracking-tight text-[var(--ink)]'
+        >
+          Rodolfo Menocal
+        </a>
+
+        <nav aria-label='Main' className='flex items-center gap-1 sm:gap-2'>
+          <ul className='hidden items-center gap-1 md:flex'>
+            {data.navbar.map((item) => {
+              const isActive = activeSection === item.id;
+              return (
+                <li key={item.id}>
+                  <a
+                    href={item.href}
+                    onClick={(e) => go(e, item.id)}
+                    aria-current={isActive ? 'location' : undefined}
+                    className={`inline-flex h-11 items-center px-3 text-[14px] font-medium transition-colors duration-150 ${
+                      isActive
+                        ? 'text-[var(--accent)]'
+                        : 'text-[var(--muted)] hover:text-[var(--ink)]'
+                    }`}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+          <ThemeSelector />
+        </nav>
+      </div>
+      <nav aria-label='Sections' className='border-t border-[var(--line)] md:hidden'>
+        <ul className='shell flex items-center justify-between gap-1 overflow-x-auto'>
+          {data.navbar.map((item) => {
             const isActive = activeSection === item.id;
-            const isScrollLink = item.href.startsWith('#');
-
-            const handleScroll = (
-              e: React.MouseEvent<HTMLAnchorElement, MouseEvent>,
-            ) => {
-              if (!isScrollLink) return;
-
-              e.preventDefault();
-
-              const elem = document.getElementById(item.id);
-
-              elem?.scrollIntoView({
-                behavior: 'smooth',
-              });
-
-              setActiveSection(item.id);
-              setTimeOfLastClick(Date.now());
-
-              window.history.pushState(null, '', `/#${item.id}`);
-            };
-
             return (
-              <li key={index}>
+              <li key={item.id}>
                 <a
                   href={item.href}
-                  className={`
-                  font-bold text-sm sm:text-base transition-colors duration-300
-                  ${
-                    isActive
-                      ? 'text-[#3dc687]'
-                      : 'text-gray-800 dark:text-gray-200 hover:text-[#3dc687]'
-                  }
-                `}
-                  onClick={(e) => handleScroll(e)}
+                  onClick={(e) => go(e, item.id)}
+                  aria-current={isActive ? 'location' : undefined}
+                  className={`inline-flex h-11 items-center px-1 text-[13px] font-medium whitespace-nowrap ${
+                    isActive ? 'text-[var(--accent)]' : 'text-[var(--muted)]'
+                  }`}
                 >
                   {item.label}
                 </a>
@@ -54,8 +73,6 @@ export default function Header() {
             );
           })}
         </ul>
-
-        <ThemeSelector />
       </nav>
     </header>
   );

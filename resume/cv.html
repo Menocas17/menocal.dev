@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rodolfo Menocal - CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+  /* Rebuilt from cv_rodolfo_menocal_v1.pdf (Word): same face, colors, rules and section order. */
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: "Noto Sans", Calibri, Arial, sans-serif;
+    font-size: 9.3pt;
+    line-height: 1.28;
+    color: #000;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page { width: 210mm; height: 297mm; overflow: hidden; padding: 9mm 15mm 8mm 17mm; }
+  a { color: #0b56a4; text-decoration: none; }
+  header { text-align: center; }
+  h1 { margin: 0; font-size: 22pt; font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
+  .links { margin-top: 2pt; font-size: 10pt; }
+  .links span { color: #000; padding: 0 2pt; }
+  .role { margin-top: 5pt; font-size: 10.5pt; font-weight: 700; }
+  .summary { margin: 2pt auto 0; max-width: 178mm; font-size: 9.6pt; line-height: 1.36; }
+
+  h2 {
+    margin: 8pt 0 0;
+    padding: 0 0 4pt 1mm;
+    font-size: 13pt;
+    font-weight: 700;
+    color: #0f4f99;
+    border-bottom: 0.8pt solid #2c4f7c;
+    letter-spacing: 0.01em;
+  }
+  section > .body { padding: 5pt 0 0 3.5mm; }
+
+  .skills p { margin: 0 0 1.5pt; }
+  .skills b { font-weight: 700; }
+
+  .item { margin-top: 5.5pt; }
+  .item:first-child { margin-top: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+  .proj-title b { font-weight: 700; }
+  .proj-title i { font-size: 9.4pt; }
+  .proj-links { white-space: nowrap; font-size: 10pt; }
+  .proj-links span { color: #000; }
+  .job-title { font-weight: 700; font-size: 10.5pt; padding-left: 1.5mm; }
+  .job-when { font-weight: 700; font-size: 10.5pt; white-space: nowrap; }
+  .sub { font-style: italic; padding-left: 1.5mm; }
+  ul { margin: 2.5pt 0 0; padding: 0; list-style: none; }
+  li { margin: 0 0 1.8pt; }
+  .more { display: inline-block; margin-top: 3pt; color: #3a6d84; text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Rodolfo Menocal</h1>
+    <div class="links">
+      <a href="mailto:rodolfomenocal17@gmail.com">Email</a><span>|</span><a href="https://www.linkedin.com/in/menocas">LinkedIn</a><span>|</span><a href="https://menocal.dev">Portfolio</a>
+    </div>
+    <div class="role">Full-Stack Software Developer</div>
+    <p class="summary">
+      Full-stack developer working professionally in Ruby on Rails on a financial ERP, and lead developer of a Rails 8 app in production
+      for 121 staff. B.S. graduate from BYU-Idaho with a strong React and Next.js foundation. I design the data model and architecture
+      first, and I use AI coding agents daily as the architect and reviewer of what gets built.
+    </p>
+  </header>
+
+  <section class="skills">
+    <h2>TECHNICAL SKILLS</h2>
+    <div class="body">
+      <p><b>Frontend Development:</b> React, Next.js, TypeScript, JavaScript, Tailwind CSS, Hotwire (Turbo, Stimulus), HTML5</p>
+      <p><b>Backend Development:</b> Ruby on Rails, Node.js, NestJS, PostgreSQL, Supabase, MongoDB</p>
+      <p><b>Testing &amp; Quality:</b> Minitest, Capybara, Cucumber, RuboCop, Brakeman</p>
+      <p><b>Tools &amp; DevOps:</b> Git, GitHub Actions (CI/CD), Docker, Render, Vercel, Cloudflare R2</p>
+      <p><b>AI-Assisted Development:</b> Claude Code, Pi coding agent with Qwen models</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>PROFESSIONAL PROJECTS</h2>
+    <div class="body">
+      <div class="item">
+        <div class="row">
+          <span class="proj-title"><b>FSY Management</b> | <i>Ruby on Rails 8, Hotwire, PostgreSQL, Tailwind CSS</i></span>
+          <span class="proj-links"><a href="https://fsynicaragua.com">[Live Site]</a> <span>|</span> <a href="https://menocal.dev/#work">[Case Study]</a></span>
+        </div>
+        <div class="row"><span class="sub">Lead Developer &amp; Technical Lead · service project for FSY 2026 Managua-Caribe</span><span class="sub">Jul 2026 – Present</span></div>
+        <ul>
+          <li>Designed and built the operations app for a youth conference of ~700 people. It is in production and used by 121 staff members.</li>
+          <li>Cut arrival check-in from ~3 hours to ~30 minutes with QR scanning, and turned a full day of manual room assignment into one click.</li>
+          <li>Architected the data model and role- and area-based authorization that protects minors' medical and contact data; shipped as an installable PWA with push alerts.</li>
+          <li>Set up CI/CD with GitHub Actions (~900 tests, Brakeman, bundler-audit, RuboCop) that gates every deploy to Render.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row">
+          <span class="proj-title"><b>FitShare-Life App</b> | <i>Next.js, Tailwind CSS, Supabase</i></span>
+          <span class="proj-links"><a href="https://fit-share-life-two.vercel.app/">[Live Demo]</a> <span>|</span> <a href="https://github.com/Menocas17/FitShare-Life">[GitHub Repo]</a></span>
+        </div>
+        <ul>
+          <li>Engineered a full-stack social fitness platform allowing users to track workouts and visualize progress.</li>
+          <li>Implemented Supabase for secure user authentication and a real-time database supporting social competition features, with a responsive, mobile-first interface.</li>
+        </ul>
+      </div>
+      <a class="more" href="https://github.com/Menocas17">See more projects</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>EXPERIENCE</h2>
+    <div class="body">
+      <div class="item">
+        <div class="row"><span class="job-title">Junior Full-Stack Ruby on Rails Developer</span><span class="job-when">Aug 2026 – Present</span></div>
+        <div class="row"><span class="sub">AG Software</span><span class="sub">Managua, Nicaragua</span></div>
+        <ul>
+          <li>Build features, screens and fixes across the backend and frontend of a large financial ERP in Ruby on Rails. Joined as an intern and now work as a junior developer.</li>
+          <li>Ranked #1 developer on the team with a 96% performance score, measured on QA rejections, code-review rejections, tasks delivered and deviation from estimates.</li>
+          <li>Delivered 76+ tasks in the first 3–4 months, including financial calculation bugs and PDF document migrations; found latent bugs and introduced new testing approaches with Cucumber and Capybara.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row"><span class="job-title">Project Coordinator</span><span class="job-when">2023 – 2024</span></div>
+        <div class="row"><span class="sub">Horizon Interactive</span><span class="sub">Remote / Managua, Nicaragua</span></div>
+        <ul>
+          <li>Optimized project workflows to resolve critical delays, coordinating a team of 6 to complete installations under strict 48-hour deadlines.</li>
+          <li>Prevented over $30K in financial losses per project by implementing strict quality controls and presenting data-driven reports.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>EDUCATION</h2>
+    <div class="body">
+      <div class="item">
+        <div class="row"><span class="job-title">Bachelor of Science in Software Development</span><span class="job-when">Graduated Dec 2025</span></div>
+        <div class="row"><span class="sub">Brigham Young University - Idaho</span><span class="sub">Rexburg, ID (Remote)</span></div>
+        <ul>
+          <li>Comprehensive program focused on software engineering principles, data structures, algorithms and the lifecycle of building scalable applications.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

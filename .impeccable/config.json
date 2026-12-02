@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "resume/cv.html"
+        ],
+        "createdAt": "2026-12-02T05:01:42.675Z",
+        "reason": "user asked to keep the original CV design: Noto Sans comes from cv_rodolfo_menocal_v1.pdf, not the site system"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "resume/cv.html"
+        ],
+        "createdAt": "2026-12-02T05:02:52.174Z",
+        "reason": "print CV matching the original Word CV's density (user asked to keep its design); 1.28 keeps it to one A4 page"
+      }
+    ]
+  }
+}

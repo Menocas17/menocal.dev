@@ -1,98 +1,109 @@
 {
-  "navbar": [
-    { "label": "Projects", "href": "#projects", "id": "projects" },
-    { "label": "Education", "href": "#education", "id": "education" },
-    { "label": "About me", "href": "#about", "id": "about" },
-    {
-      "label": "Get in touch",
-      "href": "mailto:rodolfomenocal17@gmail.com",
-      "id": "contact"
-    }
-  ],
-  "hero": {
-    "profileImage": "/photo1.jpeg",
+  "person": {
     "name": "Rodolfo Menocal",
-    "status": {
-      "text": "Open to Work",
-      "href": "https://www.linkedin.com/in/menocas/"
-    },
-
-    "ActionButtons": [
-      {
-        "text": "Get in Touch",
-        "href": "mailto:rodolfomenocal17@gmail.com",
-        "icon": "mail",
-        "outLink": false
-      },
-      {
-        "text": "Download CV",
-        "href": "/cv_rodolfo_menocal_v1.pdf",
-        "icon": "file",
-        "outLink": false
-      },
-      {
-        "text": "Linkedin",
-        "href": "https://www.linkedin.com/in/menocas",
-        "icon": "linkedin",
-        "outLink": true
-      }
-    ]
+    "role": "Full-stack developer",
+    "email": "rodolfomenocal17@gmail.com",
+    "resume": "/cv_rodolfo_menocal_v2.pdf",
+    "linkedin": "https://www.linkedin.com/in/menocas",
+    "github": "https://github.com/Menocas17",
+    "location": "Nicaragua",
+    "timezone": "UTC−6",
+    "languages": "EN / ES"
   },
-  "projects": [
+  "navbar": [
+    { "label": "Work", "href": "#work", "id": "work" },
+    { "label": "Experience", "href": "#experience", "id": "experience" },
+    { "label": "Stack", "href": "#stack", "id": "stack" },
+    { "label": "About", "href": "#about", "id": "about" },
+    { "label": "Contact", "href": "#contact", "id": "contact" }
+  ],
+  "fsy": {
+    "name": "FSY Management",
+    "summary": "The operations app behind FSY 2026 Managua-Caribe, a week-long youth conference of the Church of Jesus Christ. It replaced spreadsheets, WhatsApp groups, paper handouts and headcounts done by hand with one installable app for the whole staff.",
+    "fields": [
+      { "k": "role", "v": "Lead developer & technical lead" },
+      { "k": "users", "v": "121 staff · ~700 people during the week" },
+      { "k": "status", "v": "In production" },
+      { "k": "stack", "v": "Rails 8 · Hotwire · PostgreSQL · Tailwind" }
+    ],
+    "outcomes": [
+      { "task": "Check-in for ~700 people", "before": "~3 hours", "after": "~30 minutes" },
+      { "task": "Hotel and camp room assignment", "before": "A full day", "after": "One click, under a minute" },
+      { "task": "Schedule and announcements", "before": "Printed sheets, WhatsApp", "after": "Live agenda, push alerts" },
+      { "task": "Who is missing, which companies are incomplete", "before": "Counted by hand", "after": "Real time" }
+    ],
+    "architecture": [
+      { "title": "Requirements into a data model", "text": "I turned how the conference actually runs into the schema: hierarchical companies, counselor pairs enforced by a unique index, rooms, areas, agenda and inventory." },
+      { "title": "Who can see what", "text": "Role- and area-based authorization decides what each person can read or edit. It matters here because the app holds medical and contact data of minors." },
+      { "title": "An app people install", "text": "A PWA with push notifications and QR check-in, built mobile-first, because the staff runs the event from their phones." },
+      { "title": "Shipped behind a gate", "text": "GitHub Actions runs the tests, Brakeman, bundler-audit and RuboCop. Render only deploys when all of them pass." }
+    ],
+    "scale": [
+      { "k": "lines", "v": "~30k" },
+      { "k": "controllers", "v": "~56" },
+      { "k": "tests", "v": "~900" },
+      { "k": "commits", "v": "569" }
+    ],
+    "stack": ["Rails 8", "Hotwire", "ViewComponent", "PostgreSQL", "Solid Queue", "Tailwind CSS", "Web Push", "Docker", "Cloudflare R2", "GitHub Actions"],
+    "production": "https://fsynicaragua.com",
+    "note": "Private repository. Production requires a staff login. Screenshots come from a local copy with demo data.",
+    "images": {
+      "desktop": { "src": "/projects/fsy-dashboard.webp", "w": 1600, "h": 1000, "alt": "FSY Management dashboard with the countdown to the conference and youth and staff totals" },
+      "mobile": { "src": "/projects/fsy-mobile.webp", "w": 585, "h": 1266, "alt": "FSY Management dashboard on a phone, in dark mode" },
+      "gallery": [
+        { "src": "/projects/fsy-agenda.webp", "w": 1600, "h": 1000, "alt": "Weekly agenda grid with color-coded activity types", "caption": "agenda · 91 activities over 6 days" },
+        { "src": "/projects/fsy-organigrama.webp", "w": 1600, "h": 1000, "alt": "Org chart of the conference: direction, coordination, five auxiliary companies with their 22 companies, and the logistics areas", "caption": "org chart · 22 companies under 5 auxiliaries" }
+      ]
+    }
+  },
+  "fitshare": {
+    "name": "FitShare",
+    "summary": "A social fitness app to log workouts, track personal records and compete with friends. Authentication and a real-time database run on Supabase, with the interface built in Next.js.",
+    "stack": ["Next.js", "React", "Supabase", "Tailwind CSS"],
+    "link": "https://fit-share-life-two.vercel.app/",
+    "github": "https://github.com/Menocas17/FitShare-Life",
+    "image": { "src": "/projects/fitshare.webp", "w": 1600, "h": 1011, "alt": "FitShare dashboard showing workouts and personal records" }
+  },
+  "experience": [
     {
-      "id": "fitshare-27-01-26",
-      "name": " FitShare-Life App",
-      "extendedName": "An app to manage your workouts like a pro",
-      "technologies": [
-        { "name": "NextJS", "icon": "next" },
-        { "name": "Tailwind CSS", "icon": "tailwind" },
-        { "name": "Supabase", "icon": "supabase" }
-      ],
-      "description": "A Full Stack social fitness platform designed to track workouts, visualize progress metrics (PRs), and connect with friends for competition. Built with secure authentication and a real-time database using Supabase, wrapped in a modern UI with Next.js and Tailwind CSS",
-      "image": "/fitshare.png",
-      "link": "https://fit-share-life-two.vercel.app/",
-      "githubLink": "https://github.com/Menocas17/FitShare-Life"
+      "id": "ag-software",
+      "org": "AG Software",
+      "title": "Junior Full-Stack Ruby on Rails Developer",
+      "time": "Aug 2026 → now",
+      "place": "Nicaragua",
+      "summary": "A large financial ERP built with Ruby on Rails. I started as an intern and now work as a junior developer across backend, frontend and testing.",
+      "points": [
+        "Ranked #1 developer on the team with a 96% performance score, measured on QA rejections, code-review rejections, tasks delivered and deviation from estimates.",
+        "Delivered 76+ tasks in my first 3–4 months: new features and screens, financial calculation bugs and PDF document migrations.",
+        "Found latent bugs and reworked models and controllers that were not behaving correctly. Introduced new ways of testing with Cucumber and Capybara."
+      ]
     },
     {
-      "id": "conduit-29-04-2026",
-      "name": "Conduit RealWorld Project",
-      "extendedName": "A full-featured Medium.com clone and blogging platform",
-      "technologies": [
-        { "name": "React", "icon": "react" },
-        { "name": "TypeScript", "icon": "typescript" },
-        { "name": "Redux Toolkit", "icon": "redux" },
-        { "name": "React Router", "icon": "reactrouter" }
-      ],
-      "description": "A fully functional Medium clone built to demonstrate modern frontend architecture. It features robust authentication, personalized article feeds, user profiles etc... The application leverages RTK Query for highly efficient API caching and data fetching, strict TypeScript for type safety, and React Router v7 for seamless client-side navigation.",
-      "image": "/conduit.png",
-      "link": "https://conduitrm.netlify.app/",
-      "githubLink": "https://github.com/Menocas17/react-redux-toolkit-realworldProject"
-    },
-    {
-      "id": "notesApp-19-02-26",
-      "name": "Notes App",
-      "extendedName": "Keep all your though organized, and your ideas alive",
-      "technologies": [
-        { "name": "React", "icon": "react" },
-        { "name": "Tailwind CSS", "icon": "tailwind" },
-        { "name": "NestJS", "icon": "nest" },
-        { "name": "Prisma", "icon": "prisma" }
-      ],
-      "description": "A web application that allows users to create, edit, delete, archive, and filter notes. This project is implemented as a Single Page Application (SPA) with a REST API backend.",
-      "image": "/notes.png",
-      "link": "https://notes-app-frontend-j8kt.onrender.com",
-      "githubLink": "https://github.com/Menocas17/notes-app"
+      "id": "fsy",
+      "org": "FSY Management",
+      "title": "Lead developer & technical lead",
+      "time": "Jul 2026 → now",
+      "place": "Service project",
+      "summary": "Designed and built the operations app for FSY 2026 Managua-Caribe, from the data model to deployment, with one other contributor.",
+      "points": [
+        "Cut check-in for ~700 people from ~3 hours to ~30 minutes.",
+        "Turned a full day of room assignment into one click.",
+        "Used by 121 staff members, in production."
+      ]
     }
   ],
-  "education": [
-    {
-      "id": "BS-Software-BYU",
-      "title": "Bachelor of Science in Software Development",
-      "institution": "Brigham Young University - Idaho",
-      "time": "Graduated Dec 2025",
-      "description": "Earned a Bachelor of Science in Software Development from BYU-Idaho. This comprehensive program provided a strong foundation in software engineering principles, data structures, and the lifecycle of building scalable applications.",
-      "type": "degree",
-      "link": "https://www.michaelsutter.com/ediploma?fn=diplomastatuscheck&key=020000001bc61917efe25750a0caa2d8c9d620da13aa0d1a69f8e4c73b2a429bc08681cdaa9938795506de284ab2379294930529e746dee53245a6bfed9af9f3d1b9e464"
-    }
-  ]
+  "stack": [
+    { "layer": "interface", "items": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Hotwire"] },
+    { "layer": "application", "items": ["Ruby on Rails", "ViewComponent", "Node.js", "NestJS"] },
+    { "layer": "data", "items": ["PostgreSQL", "Supabase", "Prisma"] },
+    { "layer": "infrastructure", "items": ["Docker", "Render", "Vercel", "GitHub Actions", "Cloudflare R2"] },
+    { "layer": "quality", "items": ["Minitest", "Capybara", "Cucumber", "RuboCop", "Brakeman"] },
+    { "layer": "ai workflow", "items": ["Claude Code", "Pi agent", "Qwen"] }
+  ],
+  "education": {
+    "title": "B.S. in Software Development",
+    "institution": "Brigham Young University–Idaho",
+    "time": "Graduated Dec 2025",
+    "link": "https://www.michaelsutter.com/ediploma?fn=diplomastatuscheck&key=020000001bc61917efe25750a0caa2d8c9d620da13aa0d1a69f8e4c73b2a429bc08681cdaa9938795506de284ab2379294930529e746dee53245a6bfed9af9f3d1b9e464"
+  }
 }
