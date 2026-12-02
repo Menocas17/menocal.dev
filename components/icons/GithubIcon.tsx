@@ -1,7 +1,12 @@
-export default function GitHubIcon() {
+export default function GitHubIcon({
+  className = 'size-6',
+}: {
+  className?: string;
+}) {
   return (
     <svg
-      className='size-6'
+      className={className}
+      aria-hidden='true'
       xmlns='http://www.w3.org/2000/svg'
       width='24'
       height='24'

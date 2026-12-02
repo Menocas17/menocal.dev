@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T05:22:38+00:00",
+  "title": "Design System: menocal.dev",
+  "extensions": {
+    "colorMeta": {
+      "drafting-ground": {
+        "role": "neutral",
+        "displayName": "Drafting Ground",
+        "canonical": "#eef1ef",
+        "oklch": "oklch(95.5% 0.004 157)",
+        "tonalRamp": [
+          "oklch(15% 0.004 157)",
+          "oklch(26% 0.004 157)",
+          "oklch(37% 0.004 157)",
+          "oklch(48% 0.004 157)",
+          "oklch(59% 0.004 157)",
+          "oklch(70% 0.004 157)",
+          "oklch(82% 0.004 157)",
+          "oklch(95% 0.004 157)"
+        ]
+      },
+      "table-surface": {
+        "role": "neutral",
+        "displayName": "Table Surface",
+        "canonical": "#f8faf9",
+        "oklch": "oklch(98.3% 0.002 165)",
+        "tonalRamp": [
+          "oklch(15% 0.002 165)",
+          "oklch(26% 0.002 165)",
+          "oklch(37% 0.002 165)",
+          "oklch(48% 0.002 165)",
+          "oklch(59% 0.002 165)",
+          "oklch(70% 0.002 165)",
+          "oklch(82% 0.002 165)",
+          "oklch(95% 0.002 165)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0e1512",
+        "oklch": "oklch(18.7% 0.012 167)",
+        "tonalRamp": [
+          "oklch(15% 0.012 167)",
+          "oklch(26% 0.012 167)",
+          "oklch(37% 0.012 167)",
+          "oklch(48% 0.012 167)",
+          "oklch(59% 0.012 167)",
+          "oklch(70% 0.012 167)",
+          "oklch(82% 0.012 167)",
+          "oklch(95% 0.012 167)"
+        ]
+      },
+      "muted-graphite": {
+        "role": "neutral",
+        "displayName": "Muted Graphite",
+        "canonical": "#4b5852",
+        "oklch": "oklch(44.7% 0.019 166)",
+        "tonalRamp": [
+          "oklch(15% 0.019 166)",
+          "oklch(26% 0.019 166)",
+          "oklch(37% 0.019 166)",
+          "oklch(48% 0.019 166)",
+          "oklch(59% 0.019 166)",
+          "oklch(70% 0.019 166)",
+          "oklch(82% 0.019 166)",
+          "oklch(95% 0.019 166)"
+        ]
+      },
+      "faint-graphite": {
+        "role": "neutral",
+        "displayName": "Faint Graphite",
+        "canonical": "#59655f",
+        "oklch": "oklch(49.5% 0.018 164)",
+        "tonalRamp": [
+          "oklch(15% 0.018 164)",
+          "oklch(26% 0.018 164)",
+          "oklch(37% 0.018 164)",
+          "oklch(48% 0.018 164)",
+          "oklch(59% 0.018 164)",
+          "oklch(70% 0.018 164)",
+          "oklch(82% 0.018 164)",
+          "oklch(95% 0.018 164)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#ccd5d0",
+        "oklch": "oklch(86.5% 0.012 162)",
+        "tonalRamp": [
+          "oklch(15% 0.012 162)",
+          "oklch(26% 0.012 162)",
+          "oklch(37% 0.012 162)",
+          "oklch(48% 0.012 162)",
+          "oklch(59% 0.012 162)",
+          "oklch(70% 0.012 162)",
+          "oklch(82% 0.012 162)",
+          "oklch(95% 0.012 162)"
+        ]
+      },
+      "header-band": {
+        "role": "neutral",
+        "displayName": "Header Band",
+        "canonical": "#e1e8e4",
+        "oklch": "oklch(92.5% 0.009 161)",
+        "tonalRamp": [
+          "oklch(15% 0.009 161)",
+          "oklch(26% 0.009 161)",
+          "oklch(37% 0.009 161)",
+          "oklch(48% 0.009 161)",
+          "oklch(59% 0.009 161)",
+          "oklch(70% 0.009 161)",
+          "oklch(82% 0.009 161)",
+          "oklch(95% 0.009 161)"
+        ]
+      },
+      "grid-dot": {
+        "role": "neutral",
+        "displayName": "Grid Dot",
+        "canonical": "#d2dad5",
+        "oklch": "oklch(88.1% 0.011 159)",
+        "tonalRamp": [
+          "oklch(15% 0.011 159)",
+          "oklch(26% 0.011 159)",
+          "oklch(37% 0.011 159)",
+          "oklch(48% 0.011 159)",
+          "oklch(59% 0.011 159)",
+          "oklch(70% 0.011 159)",
+          "oklch(82% 0.011 159)",
+          "oklch(95% 0.011 159)"
+        ]
+      },
+      "relation-mint": {
+        "role": "primary",
+        "displayName": "Relation Mint",
+        "canonical": "#0a7a5a",
+        "oklch": "oklch(51.5% 0.104 166)",
+        "tonalRamp": [
+          "oklch(15% 0.104 166)",
+          "oklch(26% 0.104 166)",
+          "oklch(37% 0.104 166)",
+          "oklch(48% 0.104 166)",
+          "oklch(59% 0.104 166)",
+          "oklch(70% 0.104 166)",
+          "oklch(82% 0.104 166)",
+          "oklch(95% 0.104 166)"
+        ]
+      },
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "Accent Ink",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.0 90)",
+        "tonalRamp": [
+          "oklch(15% 0.0 90)",
+          "oklch(26% 0.0 90)",
+          "oklch(37% 0.0 90)",
+          "oklch(48% 0.0 90)",
+          "oklch(59% 0.0 90)",
+          "oklch(70% 0.0 90)",
+          "oklch(82% 0.0 90)",
+          "oklch(95% 0.0 90)"
+        ]
+      },
+      "live-green": {
+        "role": "tertiary",
+        "displayName": "Live Green",
+        "canonical": "#3b8a1e",
+        "oklch": "oklch(56.2% 0.16 139)",
+        "tonalRamp": [
+          "oklch(15% 0.16 139)",
+          "oklch(26% 0.16 139)",
+          "oklch(37% 0.16 139)",
+          "oklch(48% 0.16 139)",
+          "oklch(59% 0.16 139)",
+          "oklch(70% 0.16 139)",
+          "oklch(82% 0.16 139)",
+          "oklch(95% 0.16 139)"
+        ]
+      },
+      "dark-ground": {
+        "role": "neutral",
+        "displayName": "Drafting Ground (dark)",
+        "canonical": "#0a0d0c",
+        "oklch": "oklch(15.5% 0.005 174)",
+        "tonalRamp": [
+          "oklch(15% 0.005 174)",
+          "oklch(26% 0.005 174)",
+          "oklch(37% 0.005 174)",
+          "oklch(48% 0.005 174)",
+          "oklch(59% 0.005 174)",
+          "oklch(70% 0.005 174)",
+          "oklch(82% 0.005 174)",
+          "oklch(95% 0.005 174)"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Table Surface (dark)",
+        "canonical": "#0f1412",
+        "oklch": "oklch(18.5% 0.009 169)",
+        "tonalRamp": [
+          "oklch(15% 0.009 169)",
+          "oklch(26% 0.009 169)",
+          "oklch(37% 0.009 169)",
+          "oklch(48% 0.009 169)",
+          "oklch(59% 0.009 169)",
+          "oklch(70% 0.009 169)",
+          "oklch(82% 0.009 169)",
+          "oklch(95% 0.009 169)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Ink (dark)",
+        "canonical": "#e4ebe7",
+        "oklch": "oklch(93.4% 0.009 161)",
+        "tonalRamp": [
+          "oklch(15% 0.009 161)",
+          "oklch(26% 0.009 161)",
+          "oklch(37% 0.009 161)",
+          "oklch(48% 0.009 161)",
+          "oklch(59% 0.009 161)",
+          "oklch(70% 0.009 161)",
+          "oklch(82% 0.009 161)",
+          "oklch(95% 0.009 161)"
+        ]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Muted Graphite (dark)",
+        "canonical": "#a0aca6",
+        "oklch": "oklch(73.3% 0.016 165)",
+        "tonalRamp": [
+          "oklch(15% 0.016 165)",
+          "oklch(26% 0.016 165)",
+          "oklch(37% 0.016 165)",
+          "oklch(48% 0.016 165)",
+          "oklch(59% 0.016 165)",
+          "oklch(70% 0.016 165)",
+          "oklch(82% 0.016 165)",
+          "oklch(95% 0.016 165)"
+        ]
+      },
+      "dark-faint": {
+        "role": "neutral",
+        "displayName": "Faint Graphite (dark)",
+        "canonical": "#7f8b85",
+        "oklch": "oklch(62.5% 0.017 164)",
+        "tonalRamp": [
+          "oklch(15% 0.017 164)",
+          "oklch(26% 0.017 164)",
+          "oklch(37% 0.017 164)",
+          "oklch(48% 0.017 164)",
+          "oklch(59% 0.017 164)",
+          "oklch(70% 0.017 164)",
+          "oklch(82% 0.017 164)",
+          "oklch(95% 0.017 164)"
+        ]
+      },
+      "dark-hairline": {
+        "role": "neutral",
+        "displayName": "Hairline (dark)",
+        "canonical": "#222c28",
+        "oklch": "oklch(28.2% 0.016 169)",
+        "tonalRamp": [
+          "oklch(15% 0.016 169)",
+          "oklch(26% 0.016 169)",
+          "oklch(37% 0.016 169)",
+          "oklch(48% 0.016 169)",
+          "oklch(59% 0.016 169)",
+          "oklch(70% 0.016 169)",
+          "oklch(82% 0.016 169)",
+          "oklch(95% 0.016 169)"
+        ]
+      },
+      "dark-header-band": {
+        "role": "neutral",
+        "displayName": "Header Band (dark)",
+        "canonical": "#141b18",
+        "oklch": "oklch(21.4% 0.012 167)",
+        "tonalRamp": [
+          "oklch(15% 0.012 167)",
+          "oklch(26% 0.012 167)",
+          "oklch(37% 0.012 167)",
+          "oklch(48% 0.012 167)",
+          "oklch(59% 0.012 167)",
+          "oklch(70% 0.012 167)",
+          "oklch(82% 0.012 167)",
+          "oklch(95% 0.012 167)"
+        ]
+      },
+      "dark-grid-dot": {
+        "role": "neutral",
+        "displayName": "Grid Dot (dark)",
+        "canonical": "#17201c",
+        "oklch": "oklch(23.3% 0.015 166)",
+        "tonalRamp": [
+          "oklch(15% 0.015 166)",
+          "oklch(26% 0.015 166)",
+          "oklch(37% 0.015 166)",
+          "oklch(48% 0.015 166)",
+          "oklch(59% 0.015 166)",
+          "oklch(70% 0.015 166)",
+          "oklch(82% 0.015 166)",
+          "oklch(95% 0.015 166)"
+        ]
+      },
+      "dark-relation-mint": {
+        "role": "primary",
+        "displayName": "Relation Mint (dark)",
+        "canonical": "#6fdcb4",
+        "oklch": "oklch(81.9% 0.117 167)",
+        "tonalRamp": [
+          "oklch(15% 0.117 167)",
+          "oklch(26% 0.117 167)",
+          "oklch(37% 0.117 167)",
+          "oklch(48% 0.117 167)",
+          "oklch(59% 0.117 167)",
+          "oklch(70% 0.117 167)",
+          "oklch(82% 0.117 167)",
+          "oklch(95% 0.117 167)"
+        ]
+      },
+      "dark-accent-ink": {
+        "role": "primary",
+        "displayName": "Accent Ink (dark)",
+        "canonical": "#0a0d0c",
+        "oklch": "oklch(15.5% 0.005 174)",
+        "tonalRamp": [
+          "oklch(15% 0.005 174)",
+          "oklch(26% 0.005 174)",
+          "oklch(37% 0.005 174)",
+          "oklch(48% 0.005 174)",
+          "oklch(59% 0.005 174)",
+          "oklch(70% 0.005 174)",
+          "oklch(82% 0.005 174)",
+          "oklch(95% 0.005 174)"
+        ]
+      },
+      "dark-live-green": {
+        "role": "tertiary",
+        "displayName": "Live Green (dark)",
+        "canonical": "#9bd65a",
+        "oklch": "oklch(81.0% 0.167 131)",
+        "tonalRamp": [
+          "oklch(15% 0.167 131)",
+          "oklch(26% 0.167 131)",
+          "oklch(37% 0.167 131)",
+          "oklch(48% 0.167 131)",
+          "oklch(59% 0.167 131)",
+          "oklch(70% 0.167 131)",
+          "oklch(82% 0.167 131)",
+          "oklch(95% 0.167 131)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero name only; the sole use of weight 800."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings, alone in the section header; contact sign-off is a sibling at clamp 2.2-4rem."
+      },
+      "headline-project": {
+        "displayName": "Headline, project",
+        "purpose": "Flagship project name; the secondary project steps down to clamp 1.7-2.25rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Sub-section headings and employer names (1.5rem)."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Contact copy and summaries, muted."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Explanatory prose capped at 68ch, muted."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Bullet points, sub-section notes, task names."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav links and key/value values."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Field names, table names, counts, dates, hero meta."
+      },
+      "data-small": {
+        "displayName": "Data small",
+        "purpose": "Chips, captions, outcomes headers, the FK link, footer line."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Button press, hero row fill-in and hero copy rise."
+      },
+      {
+        "name": "ease-draw",
+        "value": "cubic-bezier(0.65, 0, 0.25, 1)",
+        "purpose": "Hero relation lines drawing by stroke-dashoffset (760ms)."
+      },
+      {
+        "name": "press",
+        "value": "transform scale(0.97) 160ms",
+        "purpose": "Button active state."
+      },
+      {
+        "name": "color-change",
+        "value": "180ms ease",
+        "purpose": "Button and link colour/underline transitions."
+      },
+      {
+        "name": "hero-entrance",
+        "value": "rows 420ms +170ms stagger from 500ms; relations 760ms from 1450ms +140ms; tables 420ms from 1950ms",
+        "purpose": "Schema assembles once on load; reduced motion collapses all to 1ms."
+      },
+      {
+        "name": "rise",
+        "value": "translateY(10px) 700ms ease-out, 90ms stagger",
+        "purpose": "Hero copy entrance."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px",
+      "purpose": "Global focus-visible ring."
+    },
+    "materials": [
+      {
+        "name": "sticky-header",
+        "value": "background: var(--bg) at 85%; backdrop-filter: blur(4px)",
+        "purpose": "Only translucent layer; legibility while scrolling."
+      },
+      {
+        "name": "dot-grid",
+        "value": "radial-gradient(var(--dot) 1px, transparent 1.3px) / 22px 22px",
+        "purpose": "Drafting-ground texture on body."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled mint primary action (Get in touch, Download resume); hover swaps to ink.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m3 7 9 6 9-6\"/></svg>Get in touch</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:var(--radius,4px);border:1px solid var(--line,#ccd5d0);font-family:var(--font-schibsted,'Schibsted Grotesk',sans-serif);font-size:15px;font-weight:600;color:var(--ink,#0e1512);background:var(--surface,#f8faf9);white-space:nowrap;cursor:pointer;transition:transform 160ms cubic-bezier(0.16,1,0.3,1),background-color 180ms ease,border-color 180ms ease,color 180ms ease;}.ds-btn:hover{border-color:var(--ink,#0e1512);}.ds-btn:active{transform:scale(0.97);}.ds-btn:focus-visible{outline:2px solid var(--accent,#0a7a5a);outline-offset:3px;}.ds-btn-primary{background:var(--accent,#0a7a5a);border-color:var(--accent,#0a7a5a);color:var(--accent-ink,#ffffff);}.ds-btn-primary:hover{background:var(--ink,#0e1512);border-color:var(--ink,#0e1512);color:var(--bg,#eef1ef);}"
+    },
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default secondary action on table surface with a hairline border.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Live app <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:var(--radius,4px);border:1px solid var(--line,#ccd5d0);font-family:var(--font-schibsted,'Schibsted Grotesk',sans-serif);font-size:15px;font-weight:600;color:var(--ink,#0e1512);background:var(--surface,#f8faf9);white-space:nowrap;cursor:pointer;transition:transform 160ms cubic-bezier(0.16,1,0.3,1),background-color 180ms ease,border-color 180ms ease,color 180ms ease;}.ds-btn:hover{border-color:var(--ink,#0e1512);}.ds-btn:active{transform:scale(0.97);}.ds-btn:focus-visible{outline:2px solid var(--accent,#0a7a5a);outline-offset:3px;}"
+    },
+    {
+      "name": "Small Button",
+      "kind": "button",
+      "refersTo": "button-sm",
+      "description": "Compact 36px button beside inline data (Copy email).",
+      "html": "<button class=\"ds-btn ds-btn-sm\" type=\"button\">Copy</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:var(--radius,4px);border:1px solid var(--line,#ccd5d0);font-family:var(--font-schibsted,'Schibsted Grotesk',sans-serif);font-size:15px;font-weight:600;color:var(--ink,#0e1512);background:var(--surface,#f8faf9);white-space:nowrap;cursor:pointer;transition:transform 160ms cubic-bezier(0.16,1,0.3,1),background-color 180ms ease,border-color 180ms ease,color 180ms ease;}.ds-btn:hover{border-color:var(--ink,#0e1512);}.ds-btn:active{transform:scale(0.97);}.ds-btn:focus-visible{outline:2px solid var(--accent,#0a7a5a);outline-offset:3px;}.ds-btn-sm{min-height:36px;padding:0 12px;font-size:13px;}"
+    },
+    {
+      "name": "Stack Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Static mono chip for stack lists.",
+      "html": "<span class=\"ds-chip\">Rails 8</span> <span class=\"ds-chip\">PostgreSQL</span> <span class=\"ds-chip\">Hotwire</span>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;font-family:var(--font-jetbrains,'JetBrains Mono',monospace);font-variant-numeric:tabular-nums;font-size:12px;line-height:1;padding:8px 10px;border:1px solid var(--line,#ccd5d0);border-radius:var(--radius,4px);color:var(--muted,#4b5852);background:var(--surface,#f8faf9);white-space:nowrap;}"
+    },
+    {
+      "name": "Entity Table",
+      "kind": "card",
+      "refersTo": "entity",
+      "description": "Signature container: header band with lowercase table name and plain count, key/value rows on hairlines.",
+      "html": "<div class=\"ds-entity\"><div class=\"ds-entity-head\"><span class=\"ds-name\">fsy_management</span><span class=\"ds-count\">3 fields</span></div><dl class=\"ds-kv\"><div><dt>role</dt><dd>Tech lead</dd></div><div><dt>users</dt><dd class=\"ds-mono\">121 staff</dd></div><div><dt>stack</dt><dd>Rails 8 · PostgreSQL</dd></div></dl></div>",
+      "css": ".ds-entity{background:var(--surface,#f8faf9);border:1px solid var(--line,#ccd5d0);border-radius:var(--radius,4px);max-width:420px;}.ds-entity-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:10px 16px;background:var(--head,#e1e8e4);border-bottom:1px solid var(--line,#ccd5d0);border-radius:4px 4px 0 0;font-family:var(--font-jetbrains,'JetBrains Mono',monospace);font-size:13px;}.ds-name{font-weight:600;color:var(--ink,#0e1512);}.ds-count{color:var(--faint,#59655f);}.ds-kv{display:grid;grid-template-columns:minmax(84px,max-content) 1fr;margin:0;}.ds-kv>div{display:contents;}.ds-kv dt,.ds-kv dd{margin:0;padding:12px 16px;border-top:1px solid var(--line,#ccd5d0);font-size:14px;}.ds-kv>div:first-child dt,.ds-kv>div:first-child dd{border-top:0;}.ds-kv dt{font-family:var(--font-jetbrains,'JetBrains Mono',monospace);color:var(--faint,#59655f);font-size:13px;}.ds-kv dd{color:var(--ink,#0e1512);font-weight:500;font-family:var(--font-schibsted,'Schibsted Grotesk',sans-serif);}.ds-kv dd.ds-mono{font-family:var(--font-jetbrains,'JetBrains Mono',monospace);font-variant-numeric:tabular-nums;}"
+    },
+    {
+      "name": "Outcomes Table",
+      "kind": "custom",
+      "refersTo": "entity",
+      "description": "Before/after results: faint struck before, mono 600 after.",
+      "html": "<div class=\"ds-entity\"><table class=\"ds-outcomes\"><thead><tr><th>task</th><th>before</th><th>with the app</th></tr></thead><tbody><tr><td>Check-in</td><td class=\"ds-before\">3 hours</td><td class=\"ds-after\">30 min</td></tr><tr><td>Room assignment</td><td class=\"ds-before\">1 day</td><td class=\"ds-after\">&lt;1 min</td></tr></tbody></table></div>",
+      "css": ".ds-entity{background:var(--surface,#f8faf9);border:1px solid var(--line,#ccd5d0);border-radius:var(--radius,4px);overflow:hidden;}.ds-outcomes{width:100%;border-collapse:collapse;font-size:15px;font-family:var(--font-schibsted,'Schibsted Grotesk',sans-serif);color:var(--ink,#0e1512);}.ds-outcomes th{text-align:left;font-family:var(--font-jetbrains,'JetBrains Mono',monospace);font-size:12px;font-weight:500;color:var(--faint,#59655f);padding:10px 16px;background:var(--head,#e1e8e4);border-bottom:1px solid var(--line,#ccd5d0);}.ds-outcomes td{padding:14px 16px;border-top:1px solid var(--line,#ccd5d0);vertical-align:top;}.ds-outcomes tr:first-child td{border-top:0;}.ds-before{color:var(--faint,#59655f);text-decoration:line-through;text-decoration-thickness:1px;}.ds-after{font-family:var(--font-jetbrains,'JetBrains Mono',monospace);font-weight:600;}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "Mint 600 link whose transparent underline fades in on hover.",
+      "html": "<a class=\"ds-link\" href=\"#\">fsynicaragua.com <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\"/></svg></a>",
+      "css": ".ds-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent,#0a7a5a);font-family:var(--font-schibsted,'Schibsted Grotesk',sans-serif);font-size:16px;font-weight:600;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:0.22em;transition:text-decoration-color 180ms ease;}.ds-link:hover{text-decoration-color:currentColor;}.ds-link:focus-visible{outline:2px solid var(--accent,#0a7a5a);outline-offset:3px;border-radius:2px;}"
+    },
+    {
+      "name": "FK Link",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "The single foreign-key link in Experience, jumping to the project.",
+      "html": "<a class=\"ds-fk\" href=\"#\"><span class=\"ds-fk-mark\">FK</span> projects.fsy_management</a>",
+      "css": ".ds-fk{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-jetbrains,'JetBrains Mono',monospace);font-size:12px;color:var(--faint,#59655f);text-decoration:none;}.ds-fk:hover{color:var(--accent,#0a7a5a);}.ds-fk-mark{font-weight:600;color:var(--accent,#0a7a5a);}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky header: wordmark, muted section links, mint active item, theme toggle.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-wordmark\" href=\"#\">Rodolfo Menocal</a><nav><a class=\"ds-nav-link\" href=\"#\">Work</a><a class=\"ds-nav-link\" href=\"#\" aria-current=\"location\">Experience</a><a class=\"ds-nav-link\" href=\"#\">Stack</a><a class=\"ds-nav-link\" href=\"#\">About</a><button class=\"ds-toggle\" type=\"button\" aria-label=\"Switch to dark theme\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z\"/></svg></button></nav></header>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:64px;padding:0 20px;border-bottom:1px solid var(--line,#ccd5d0);background:color-mix(in srgb,var(--bg,#eef1ef) 85%,transparent);backdrop-filter:blur(4px);font-family:var(--font-schibsted,'Schibsted Grotesk',sans-serif);}.ds-nav nav{display:flex;align-items:center;gap:4px;}.ds-wordmark{font-size:15px;font-weight:600;letter-spacing:-0.025em;color:var(--ink,#0e1512);text-decoration:none;}.ds-nav-link{display:inline-flex;align-items:center;height:44px;padding:0 12px;font-size:14px;font-weight:500;color:var(--muted,#4b5852);text-decoration:none;transition:color 150ms;}.ds-nav-link:hover{color:var(--ink,#0e1512);}.ds-nav-link[aria-current]{color:var(--accent,#0a7a5a);}.ds-nav-link:focus-visible,.ds-toggle:focus-visible{outline:2px solid var(--accent,#0a7a5a);outline-offset:3px;border-radius:2px;}.ds-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;background:none;border-radius:4px;color:var(--muted,#4b5852);cursor:pointer;transition:color 150ms,transform 150ms;}.ds-toggle:hover{color:var(--ink,#0e1512);}.ds-toggle:active{transform:scale(0.95);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Live Schema",
+    "overview": "**Creative North Star: \"The Live Schema\"**\n\nThe site is an entity-relationship diagram of one developer. The hero draws it literally: a `developer` record whose fields fill row by row, then relations that draw out to `experience`, `projects` and `stack` tables, each of which links to its section. Every later section is one of those tables opened up: content sits as records in hairline tables on a dotted green-grey drafting ground, never in floating cards.\n\nDensity is calm and technical. A grotesk carries the voice (the name at heavy weight, headings at semibold); every datum (field names, dates, stack, metrics, counts) is monospace. One mint green accent, derived from the site icon, means \"this connects\": relations, links, the primary action, the current section. A separate, yellower green marks live status only. Everything else is ink and graphite on a pale green-grey ground, near-black in dark mode.\n\nSchema notation is a seasoning, not a wallpaper. Primary/foreign-key markers and crow's-foot relations live in the hero diagram and in one real foreign-key link in Experience; section headers carry only their heading. Depth is hairlines and tone steps, never shadows.",
+    "keyCharacteristics": [
+      "Content blocks are entity tables: a tinted header band with a lowercase mono table name and a plain count, hairline rows beneath.",
+      "1px hairline borders, 4px corners, flat surfaces, no shadows.",
+      "Grotesk for voice, mono for data; the split is strict.",
+      "One mint green accent for relations, links, the filled primary button and the active nav item; a separate live green for the status dot only.",
+      "Orthogonal relation lines with crow's-foot ends and cardinality labels, reserved for the hero diagram.",
+      "Light and dark themes are full token swaps under `.dark`, not inversions."
+    ],
+    "rules": [
+      {
+        "name": "The Relation Colour Rule",
+        "body": "Mint means \"this connects\": a relation, a link, the primary action, the current section. If an element does not lead somewhere, it is not mint.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Greens Rule",
+        "body": "Relation Mint and Live Green are different tokens with different jobs. Live Green appears only as the 7-8px status dot; it never substitutes for the accent, and the accent never marks status.",
+        "section": "colors"
+      },
+      {
+        "name": "The Four Weights Rule",
+        "body": "800 belongs to the hero name alone. Headings are 600; nav links and record values 500; body 400. Buttons, links and table names use 600 as emphasis, never 700 or 800.",
+        "section": "typography"
+      },
+      {
+        "name": "The Data Wears Mono Rule",
+        "body": "Field names, identifiers, numbers, dates, stack names, counts and metrics are JetBrains Mono. Sentences and the names of people, companies and products are Schibsted Grotesk.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lowercase Schema Rule",
+        "body": "Table names, field names and column headers are lowercase as in a database (`fsy_management`, `with the app`), never uppercase-tracked labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Depth Rule",
+        "body": "Separate things with a 1px hairline or a tone step, never a shadow. A table lifts off the ground by its surface fill and border, nothing else.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put new content in an entity table: header band with a lowercase mono table name and a plain count.",
+      "Do set every datum (field names, dates, stack, metrics, counts) in JetBrains Mono with tabular numerals, and every sentence in Schibsted Grotesk.",
+      "Do keep text on the 12/13/14/15/16/18px scale and weights at 800 (hero name only), 600, 500 and 400.",
+      "Do use Relation Mint for relations, links, the filled primary button and the active nav item; use Live Green only for the status dot.",
+      "Do separate surfaces with 1px hairlines and the ground / surface / header-band tone steps.",
+      "Do keep corners at 4px everywhere and hero relation lines orthogonal with crow's-foot ends.",
+      "Do keep tap targets at 44px and the 2px mint focus outline at 3px offset.",
+      "Do define every colour as a token that swaps under `.dark`."
+    ],
+    "donts": [
+      "Don't use drop shadows or glows anywhere; depth is hairlines and tone.",
+      "Don't wrap content in floating cards or a project-card grid; records go in tables.",
+      "Don't add captions, eyebrows or kickers to section headers (no `table x · n rows`); the h2 stands alone.",
+      "Don't spread PK/FK markers or crow's-foot relations beyond the hero diagram and the single real FK link in Experience.",
+      "Don't colour job titles or bullet arrows with the accent; titles are muted, arrows faint.",
+      "Don't add gradients other than the background dot grid, or a second accent hue."
+    ]
+  }
+}
